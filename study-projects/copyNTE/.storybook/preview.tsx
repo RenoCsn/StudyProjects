@@ -3,6 +3,23 @@ import '../src/index.css'
 
 const preview: Preview = {
   parameters: {
+    options: {
+      storySort: {
+        order: [
+          'Project',
+          'Atoms',
+          ['Overview', '*'],
+          'Molecules',
+          ['Overview', '*'],
+          'Organisms',
+          ['Overview', '*'],
+          'Templates',
+          ['Overview', '*'],
+          'Pages',
+          ['Overview', '*'],
+        ],
+      },
+    },
     controls: {
       matchers: {
         color: /(background|color)$/i,

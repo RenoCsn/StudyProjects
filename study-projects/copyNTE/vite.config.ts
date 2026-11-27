@@ -27,6 +27,20 @@ export default defineConfig({
     open: true,
   },
   test: {
+    coverage: {
+      provider: 'v8',
+      reporter: ['text'],
+      include: [
+        'src/Components/Atoms/Button/index.tsx',
+        'src/Components/Atoms/Typography/index.tsx',
+      ],
+      thresholds: {
+        lines: 100,
+        functions: 100,
+        branches: 100,
+        statements: 100,
+      },
+    },
     projects: [
       {
         extends: true,
