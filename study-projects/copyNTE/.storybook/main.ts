@@ -2,8 +2,9 @@ import type { StorybookConfig } from '@storybook/react-vite';
 
 const config: StorybookConfig = {
   "stories": [
-    "../src/**/*.mdx",
-    "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"
+    "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)",
+    "../src/stories/Components/Atoms/Typography/Typography.mdx",
+    "../src/stories/Components/Atoms/Button/Button.mdx"
   ],
   "addons": [
     "@chromatic-com/storybook",

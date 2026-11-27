@@ -1,0 +1,49 @@
+import { Controls, Description, Meta, Primary, Stories, Title } from '@storybook/addon-docs/blocks'
+
+import * as TypographyStories from './Typography.stories'
+
+<Meta of={TypographyStories} />
+
+<Title />
+<Description />
+
+`variant` is the HTML tag. `size` is a number and is written in rem, which replaces the tag default. `color` selects one of the global text tokens in `src/index.css`. Any other prop is passed to the tag, including `className`, `style`, `id`, `ref`, and event handlers.
+
+## Default sizes
+
+| Tag | Size |
+| --- | --- |
+| h1 | 3.5rem |
+| h2 | 2.5rem |
+| h3 | 2rem |
+| h4 | 1.5rem |
+| h5 | 1.25rem |
+| h6 | 1rem |
+| p | 1rem |
+| span | 1rem |
+
+Headings use `--heading`. Paragraph and span use `--sans`.
+
+## Text tokens
+
+| Prop | Variable | Hex |
+| --- | --- | --- |
+| text-primary | --text-primary | #1d1d1d |
+| text-secondary | --text-secondary | #919191 |
+| text-muted | --text-muted | #e3e3e3 |
+| text-accent | --text-accent | #433A30 |
+| text-strong | --text-strong | #171717 |
+| text-inverse | --text-inverse | #eaeaea |
+| text-faint | --text-faint | #cccccc |
+| text-white | --text-white | #fff |
+| text-black | --text-black | #000 |
+
+```tsx
+<TypographyComponent variant="h1" size={3.5} color="text-primary">
+  Neverness to Everness
+</TypographyComponent>
+```
+
+<Primary />
+<Controls />
+<Stories />

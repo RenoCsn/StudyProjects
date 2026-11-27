@@ -1,0 +1,91 @@
+.root {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: var(--typography-size, 1rem);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  font-family: var(--heading);
+  font-weight: 500;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.h1 {
+  --typography-size: 3.5rem;
+  letter-spacing: -0.03em;
+}
+
+.h2 {
+  --typography-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+.h3 {
+  --typography-size: 2rem;
+}
+
+.h4 {
+  --typography-size: 1.5rem;
+}
+
+.h5 {
+  --typography-size: 1.25rem;
+}
+
+.h6 {
+  --typography-size: 1rem;
+}
+
+.p {
+  --typography-size: 1rem;
+  text-wrap: pretty;
+}
+
+.span {
+  --typography-size: 1rem;
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-accent {
+  color: var(--text-accent);
+}
+
+.text-strong {
+  color: var(--text-strong);
+}
+
+.text-inverse {
+  color: var(--text-inverse);
+}
+
+.text-faint {
+  color: var(--text-faint);
+}
+
+.text-white {
+  color: var(--text-white);
+}
+
+.text-black {
+  color: var(--text-black);
+}
