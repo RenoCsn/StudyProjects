@@ -14,7 +14,7 @@
 }
 
 .button:focus-visible {
-  outline: 2px solid #1c1c1c;
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
 
@@ -33,42 +33,42 @@
   --frame-border: 5px;
   --label-size: 36px;
   --caption-size: 13px;
-  --dot: rgba(25, 70, 100, 0.5);
-  --script: #1c95b3;
+  --dot: var(--halftone-cyan);
+  --script: var(--script-cyan);
   width: var(--frame-width);
   height: var(--frame-height);
   padding: 24px 10px 6px;
-  border: var(--frame-border) solid #1c1c1c;
+  border: var(--frame-border) solid var(--ink);
   border-radius: var(--frame-radius);
-  color: #1c1c1c;
+  color: var(--ink);
   overflow: hidden;
   justify-content: flex-start;
 }
 
 .primary {
-  background-color: #39d5fc;
+  background-color: var(--fill-cyan);
 }
 
 .secondary {
-  --dot: rgba(90, 40, 130, 0.42);
-  --script: #a767d3;
-  background-color: #cf89ff;
+  --dot: var(--halftone-purple);
+  --script: var(--script-purple);
+  background-color: var(--fill-purple);
 }
 
 .primary:hover:not(:disabled),
 .secondary:hover:not(:disabled) {
-  background-color: #39d5fc;
+  background-color: var(--fill-cyan);
 }
 
 .primary:hover:not(:disabled) {
-  --dot: rgba(90, 40, 130, 0.42);
-  --script: #a767d3;
-  background-color: #cf89ff;
+  --dot: var(--halftone-purple);
+  --script: var(--script-purple);
+  background-color: var(--fill-purple);
 }
 
 .secondary:hover:not(:disabled) {
-  --dot: rgba(25, 70, 100, 0.5);
-  --script: #1c95b3;
+  --dot: var(--halftone-cyan);
+  --script: var(--script-cyan);
 }
 
 .primary::before,
@@ -83,10 +83,10 @@
   background-size: 3px 3px;
   mask-repeat: no-repeat;
   mask-image:
-    radial-gradient(20% 46% at 0% 0%, #000 0%, transparent 100%),
-    radial-gradient(20% 46% at 100% 0%, #000 0%, transparent 100%),
-    radial-gradient(20% 46% at 0% 100%, #000 0%, transparent 100%),
-    radial-gradient(20% 46% at 100% 100%, #000 0%, transparent 100%);
+    radial-gradient(20% 46% at 0% 0%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(20% 46% at 100% 0%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(20% 46% at 0% 100%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(20% 46% at 100% 100%, var(--text-black) 0%, transparent 100%);
   pointer-events: none;
 }
 
@@ -94,19 +94,19 @@
   --plate-width: 303px;
   --plate-height: 81px;
   --label-size: 30px;
-  --dot: rgba(20, 20, 20, 0.8);
+  --dot: var(--halftone-ink);
   width: var(--plate-width);
   height: var(--plate-height);
-  background-color: #898989;
-  color: #1a1a1a;
-  border: 3px solid #3f3f3f;
+  background-color: var(--plate);
+  color: var(--ink-soft);
+  border: 3px solid var(--line);
   border-radius: 8px;
   cursor: default;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 0 0 1px var(--line-glow);
 }
 
 .disabled::before {
-  background-image: radial-gradient(circle, rgba(28, 28, 28, 0.92) 0.9px, transparent 1.1px);
+  background-image: radial-gradient(circle, var(--halftone-ink-strong) 0.9px, transparent 1.1px);
   background-size: 3px 3px;
 }
 
@@ -168,11 +168,11 @@
   width: max-content;
   min-width: var(--nav-width);
   height: var(--nav-height);
-  background-color: #39d5fc;
-  border: 1px solid #858585;
+  background-color: var(--fill-cyan);
+  border: 1px solid var(--line-quiet);
   border-radius: var(--nav-radius);
   padding-inline: 0.5rem;
-  color: #1c1c1c;
+  color: var(--ink);
 }
 
 .cleanPrimary .label {
@@ -180,8 +180,8 @@
 }
 
 .cleanPrimary:hover:not(:disabled) {
-  background-color: #6abaff;
-  border-color: #000;
+  background-color: var(--fill-blue-bright);
+  border-color: var(--text-black);
 }
 
 .cleanSecondary {
@@ -190,10 +190,10 @@
   --sub-size: 24px;
   width: var(--sub-width);
   height: var(--sub-height);
-  background-color: #39d5fc;
-  border: 3px solid #414141;
+  background-color: var(--fill-cyan);
+  border: 3px solid var(--line-strong);
   border-radius: 6px;
-  color: #2f2f2f;
+  color: var(--ink-muted);
 }
 
 .cleanSecondary .label {
@@ -204,19 +204,19 @@
 }
 
 .cleanSecondary:hover:not(:disabled) {
-  background-color: #fb5692;
-  color: #eaeaea;
+  background-color: var(--fill-pink);
+  color: var(--text-inverse);
 }
 
 .tertiary {
   --plate-width: 303px;
   --plate-height: 81px;
   --label-size: 34px;
-  --dot: rgba(25, 70, 100, 0.5);
+  --dot: var(--halftone-cyan);
   width: var(--plate-width);
   height: var(--plate-height);
-  background-color: #69b9fe;
-  border: 3px solid #3f3f3f;
+  background-color: var(--fill-blue);
+  border: 3px solid var(--line);
   border-radius: 10px;
   color: var(--text-accent);
 }
@@ -229,15 +229,15 @@
   background-image: radial-gradient(circle, var(--dot) 0.85px, transparent 0.95px);
   background-size: 2.8px 2.8px;
   mask-image:
-    radial-gradient(20% 50% at 0% 0%, #000 0%, transparent 100%),
-    radial-gradient(20% 50% at 100% 0%, #000 0%, transparent 100%),
-    radial-gradient(20% 50% at 0% 100%, #000 0%, transparent 100%),
-    radial-gradient(20% 50% at 100% 100%, #000 0%, transparent 100%);
+    radial-gradient(20% 50% at 0% 0%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(20% 50% at 100% 0%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(20% 50% at 0% 100%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(20% 50% at 100% 100%, var(--text-black) 0%, transparent 100%);
 }
 
 .tertiary:hover:not(:disabled) {
-  --dot: rgba(90, 60, 20, 0.45);
-  background-color: #fde290;
+  --dot: var(--halftone-gold);
+  background-color: var(--fill-yellow);
 }
 
 .navIcons {
@@ -245,9 +245,9 @@
   width: var(--icon-size);
   height: var(--icon-size);
   border-radius: 6px;
-  border: 1px solid #353535;
-  background-color: #1d1d1d;
-  color: #aaaaaa;
+  border: 1px solid var(--line-nav);
+  background-color: var(--text-primary);
+  color: var(--icon-muted);
 }
 
 .navIcons .label {
@@ -272,9 +272,9 @@
 
 .navIcons:hover:not(:disabled),
 .navIcons.active {
-  background-color: #fb5692;
-  color: #1d1d1d;
-  border-color: #1d1d1d;
+  background-color: var(--fill-pink);
+  color: var(--text-primary);
+  border-color: var(--text-primary);
 }
 
 .menuButton {
@@ -283,8 +283,8 @@
   height: var(--icon-size);
   border: none;
   border-radius: 50%;
-  background-color: #f2f2f2;
-  color: #1a1a1a;
+  background-color: var(--surface-soft);
+  color: var(--ink-soft);
 }
 
 .menuButton .label {
@@ -303,8 +303,8 @@
 }
 
 .menuButton:hover:not(:disabled) {
-  background-color: #fb5692;
-  color: #1a1a1a;
+  background-color: var(--fill-pink);
+  color: var(--ink-soft);
 }
 
 .mobileCTA {
@@ -313,8 +313,8 @@
   height: 55px;
   border: none;
   border-radius: 8px;
-  background-color: #fb5692;
-  color: #1d1d1d;
+  background-color: var(--fill-pink);
+  color: var(--text-primary);
   overflow: hidden;
 }
 
@@ -327,17 +327,17 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background-image: radial-gradient(circle, rgba(110, 24, 52, 0.9) 0.7px, transparent 0.95px);
+  background-image: radial-gradient(circle, var(--halftone-pink) 0.7px, transparent 0.95px);
   background-size: 3px 3px;
   mask-repeat: no-repeat;
   mask-image:
-    radial-gradient(34% 90% at 0% 0%, #000 0%, transparent 100%),
-    radial-gradient(34% 90% at 100% 100%, #000 0%, transparent 100%);
+    radial-gradient(34% 90% at 0% 0%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(34% 90% at 100% 100%, var(--text-black) 0%, transparent 100%);
   pointer-events: none;
 }
 
 .mobileCTA:hover:not(:disabled) {
-  background-color: #ff6aa0;
+  background-color: var(--fill-pink-light);
 }
 
 @media (max-width: 768px) {
@@ -356,9 +356,9 @@
     --nav-height: 30px;
     --nav-radius: 999px;
     --label-size: 14px;
-    background-color: #1d1d1d;
-    color: #fefefe;
-    border: 1px solid #fefefe;
+    background-color: var(--text-primary);
+    color: var(--surface-paper);
+    border: 1px solid var(--surface-paper);
   }
 
   .cleanPrimary:not(.desktop)::before {
@@ -366,18 +366,18 @@
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    background-image: radial-gradient(circle, #fefefe 0.6px, transparent 0.85px);
+    background-image: radial-gradient(circle, var(--surface-paper) 0.6px, transparent 0.85px);
     background-size: 3px 3px;
     mask-repeat: no-repeat;
     mask-image:
-      radial-gradient(36% 90% at 0% 100%, #000 0%, transparent 100%),
-      radial-gradient(36% 90% at 100% 0%, #000 0%, transparent 100%);
+      radial-gradient(36% 90% at 0% 100%, var(--text-black) 0%, transparent 100%),
+      radial-gradient(36% 90% at 100% 0%, var(--text-black) 0%, transparent 100%);
     pointer-events: none;
   }
 
   .cleanPrimary:not(.desktop):hover:not(:disabled) {
-    background-color: #2a2a2a;
-    border-color: #fefefe;
+    background-color: var(--ink-raised);
+    border-color: var(--surface-paper);
   }
 
   .cleanSecondary:not(.desktop) {
@@ -390,8 +390,8 @@
     --icon-size: 60px;
   border-radius: 6px;
   border: none;
-  background-color: #f2f2f2;
-  color: #1a1a1a;
+  background-color: var(--surface-soft);
+  color: var(--ink-soft);
 }
 
   .navIcons:not(.desktop) .label {
@@ -405,9 +405,9 @@
 
   .navIcons:not(.desktop):hover:not(:disabled),
   .navIcons:not(.desktop).active {
-    background-color: #fb5692;
-    color: #1a1a1a;
-    border-color: #1a1a1a;
+    background-color: var(--fill-pink);
+    color: var(--ink-soft);
+    border-color: var(--ink-soft);
   }
 
   .primary:not(.desktop) .script,
@@ -451,9 +451,9 @@
   --nav-height: 30px;
   --nav-radius: 999px;
   --label-size: 14px;
-  background-color: #1d1d1d;
-  color: #fefefe;
-  border: 1px solid #fefefe;
+  background-color: var(--text-primary);
+  color: var(--surface-paper);
+  border: 1px solid var(--surface-paper);
 }
 
 .mobile.cleanPrimary::before {
@@ -461,18 +461,18 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background-image: radial-gradient(circle, #fefefe 0.6px, transparent 0.85px);
+  background-image: radial-gradient(circle, var(--surface-paper) 0.6px, transparent 0.85px);
   background-size: 3px 3px;
   mask-repeat: no-repeat;
   mask-image:
-    radial-gradient(36% 90% at 0% 100%, #000 0%, transparent 100%),
-    radial-gradient(36% 90% at 100% 0%, #000 0%, transparent 100%);
+    radial-gradient(36% 90% at 0% 100%, var(--text-black) 0%, transparent 100%),
+    radial-gradient(36% 90% at 100% 0%, var(--text-black) 0%, transparent 100%);
   pointer-events: none;
 }
 
 .mobile.cleanPrimary:hover:not(:disabled) {
-  background-color: #2a2a2a;
-  border-color: #fefefe;
+  background-color: var(--ink-raised);
+  border-color: var(--surface-paper);
 }
 
 .mobile.cleanSecondary {
@@ -485,15 +485,15 @@
   --icon-size: 60px;
   border-radius: 6px;
   border: none;
-  background-color: #f2f2f2;
-  color: #1a1a1a;
+  background-color: var(--surface-soft);
+  color: var(--ink-soft);
 }
 
 .mobile.navIcons:hover:not(:disabled),
 .mobile.navIcons.active {
-  background-color: #fb5692;
-  color: #1a1a1a;
-  border-color: #1a1a1a;
+  background-color: var(--fill-pink);
+  color: var(--ink-soft);
+  border-color: var(--ink-soft);
 }
 
 .mobile .script {

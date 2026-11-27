@@ -106,17 +106,43 @@ textarea:not([rows]) {
   --text-white: #fff;
   --text-black: #000;
 
+  /* Shared button paints. Named by color because several variants reuse each one. */
+  --fill-cyan: #39d5fc;
+  --fill-purple: #cf89ff;
+  --fill-blue: #69b9fe;
+  --fill-blue-bright: #6abaff;
+  --fill-yellow: #fde290;
+  --fill-pink: #fb5692;
+  --fill-pink-light: #ff6aa0;
+  --script-cyan: #1c95b3;
+  --script-purple: #a767d3;
+
+  --ink: #1c1c1c;
+  --ink-soft: #1a1a1a;
+  --ink-muted: #2f2f2f;
+  --ink-raised: #2a2a2a;
+  --line: #3f3f3f;
+  --line-strong: #414141;
+  --line-nav: #353535;
+  --line-quiet: #858585;
+  --plate: #898989;
+  --icon-muted: #aaaaaa;
+  --surface-soft: #f2f2f2;
+  --surface-paper: #fefefe;
+
+  --halftone-cyan: rgba(25, 70, 100, 0.5);
+  --halftone-purple: rgba(90, 40, 130, 0.42);
+  --halftone-gold: rgba(90, 60, 20, 0.45);
+  --halftone-ink: rgba(20, 20, 20, 0.8);
+  --halftone-ink-strong: rgba(28, 28, 28, 0.92);
+  --halftone-pink: rgba(110, 24, 52, 0.9);
+  --line-glow: rgba(255, 255, 255, 0.22);
+
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: 'Bahnschrift NTE', Bahnschrift, 'Segoe UI', sans-serif;
   --heading: 'HY NTE', 'Bahnschrift NTE', Bahnschrift, sans-serif;
@@ -141,16 +167,6 @@ textarea:not([rows]) {
     --bg: #16171d;
     --border: #2e303a;
     --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
   }
 }
 

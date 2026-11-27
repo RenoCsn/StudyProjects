@@ -13,17 +13,17 @@ import * as ButtonStories from './Button.stories'
 
 | Variant | Role | Fill | Label |
 | --- | --- | --- | --- |
-| primary | PC download | #39d5fc | #1c1c1c |
-| secondary | Other platforms | #cf89ff | #1c1c1c |
-| tertiary | More intel | #69b9fe | #433A30 |
-| cleanPrimary | Header download | #39d5fc | #1c1c1c |
-| cleanSecondary | Subscribe | #39d5fc | #2f2f2f |
-| disabled | Coming soon | #898989 | #1a1a1a |
-| navIcons | Header icon | #1d1d1d | #aaaaaa |
-| menuButton | Round menu | #f2f2f2 | #1a1a1a |
-| mobileCTA | Pink mobile download | #fb5692 | #1d1d1d |
+| primary | PC download | `--fill-cyan` | `--ink` |
+| secondary | Other platforms | `--fill-purple` | `--ink` |
+| tertiary | More intel | `--fill-blue` | `--text-accent` |
+| cleanPrimary | Header download | `--fill-cyan` | `--ink` |
+| cleanSecondary | Subscribe | `--fill-cyan` | `--ink-muted` |
+| disabled | Coming soon | `--plate` | `--ink-soft` |
+| navIcons | Header icon | `--text-primary` | `--icon-muted` |
+| menuButton | Round menu | `--surface-soft` | `--ink-soft` |
+| mobileCTA | Pink mobile download | `--fill-pink` | `--text-primary` |
 
-Primary hover is #cf89ff. Secondary hover is #39d5fc. Tertiary hover is #fde290. Header and subscribe hover are #6abaff and #fb5692. Icon buttons hover to #fb5692.
+Primary hover is `--fill-purple`. Secondary hover is `--fill-cyan`. Tertiary hover is `--fill-yellow`. Header and subscribe hover are `--fill-blue-bright` and `--fill-pink`. Icon buttons hover to `--fill-pink`.
 
 ## Frames
 
@@ -38,7 +38,7 @@ Primary hover is #cf89ff. Secondary hover is #39d5fc. Tertiary hover is #fde290.
 | menuButton | 68×68 | 68×68 |
 | mobileCTA | 226×55, label 22px | 226×55, label 22px |
 
-The mobile header download is #1d1d1d with #fefefe type. The mobile nav icon is a 60px light square. `mobileCTA` stays the pink frame at every width.
+The mobile header download is `--text-primary` with `--surface-paper` type. The mobile nav icon is a 60px light square. `mobileCTA` stays the pink frame at every width.
 
 ## Icons
 
