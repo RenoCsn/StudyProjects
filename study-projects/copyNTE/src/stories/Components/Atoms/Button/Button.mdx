@@ -1,5 +1,7 @@
 import { Controls, Description, Meta, Primary, Stories, Title } from '@storybook/addon-docs/blocks'
 
+import { ColorSwatch } from '../../../Docs/ColorSwatch'
+import { DocCode, DocTable } from '../../../Docs/DocTable'
 import * as ButtonStories from './Button.stories'
 
 <Meta of={ButtonStories} />
@@ -11,42 +13,167 @@ import * as ButtonStories from './Button.stories'
 
 ## Variants
 
-| Variant | Role | Fill | Label |
-| --- | --- | --- | --- |
-| primary | PC download | `--fill-cyan` | `--ink` |
-| secondary | Other platforms | `--fill-purple` | `--ink` |
-| tertiary | More intel | `--fill-blue` | `--text-accent` |
-| cleanPrimary | Header download | `--fill-cyan` | `--ink` |
-| cleanSecondary | Subscribe | `--fill-cyan` | `--ink-muted` |
-| disabled | Coming soon | `--plate` | `--ink-soft` |
-| navIcons | Header icon | `--text-primary` | `--icon-muted` |
-| menuButton | Round menu | `--surface-soft` | `--ink-soft` |
-| mobileCTA | Pink mobile download | `--fill-pink` | `--text-primary` |
+<DocTable
+  columns={['Variant', 'Role', 'Fill', 'Label']}
+  rows={[
+    [
+      <DocCode>primary</DocCode>,
+      'PC download',
+      <ColorSwatch token="--fill-cyan" />,
+      <ColorSwatch token="--ink" />,
+    ],
+    [
+      <DocCode>secondary</DocCode>,
+      'Other platforms',
+      <ColorSwatch token="--fill-purple" />,
+      <ColorSwatch token="--ink" />,
+    ],
+    [
+      <DocCode>tertiary</DocCode>,
+      'More intel',
+      <ColorSwatch token="--fill-blue" />,
+      <ColorSwatch token="--text-accent" />,
+    ],
+    [
+      <DocCode>cleanPrimary</DocCode>,
+      'Header download',
+      <ColorSwatch token="--fill-cyan" />,
+      <ColorSwatch token="--ink" />,
+    ],
+    [
+      <DocCode>cleanSecondary</DocCode>,
+      'Subscribe',
+      <ColorSwatch token="--fill-cyan" />,
+      <ColorSwatch token="--ink-muted" />,
+    ],
+    [
+      <DocCode>disabled</DocCode>,
+      'Coming soon',
+      <ColorSwatch token="--plate" />,
+      <ColorSwatch token="--ink-soft" />,
+    ],
+    [
+      <DocCode>navIcons</DocCode>,
+      'Header icon',
+      <ColorSwatch token="--text-primary" />,
+      <ColorSwatch token="--icon-muted" />,
+    ],
+    [
+      <DocCode>menuButton</DocCode>,
+      'Round menu',
+      <ColorSwatch token="--surface-soft" />,
+      <ColorSwatch token="--ink-soft" />,
+    ],
+    [
+      <DocCode>mobileCTA</DocCode>,
+      'Pink mobile download',
+      <ColorSwatch token="--fill-pink" />,
+      <ColorSwatch token="--text-primary" />,
+    ],
+  ]}
+/>
 
-Primary hover is `--fill-purple`. Secondary hover is `--fill-cyan`. Tertiary hover is `--fill-yellow`. Header and subscribe hover are `--fill-blue-bright` and `--fill-pink`. Icon buttons hover to `--fill-pink`.
+## Hover
+
+<DocTable
+  columns={['Variant', 'Fill', 'Label']}
+  rows={[
+    [
+      <DocCode>primary</DocCode>,
+      <ColorSwatch token="--fill-purple" />,
+      <ColorSwatch token="--ink" />,
+    ],
+    [
+      <DocCode>secondary</DocCode>,
+      <ColorSwatch token="--fill-cyan" />,
+      <ColorSwatch token="--ink" />,
+    ],
+    [
+      <DocCode>tertiary</DocCode>,
+      <ColorSwatch token="--fill-yellow" />,
+      <ColorSwatch token="--text-accent" />,
+    ],
+    [
+      <DocCode>cleanPrimary</DocCode>,
+      <ColorSwatch token="--fill-blue-bright" />,
+      <ColorSwatch token="--ink" />,
+    ],
+    [
+      <DocCode>cleanSecondary</DocCode>,
+      <ColorSwatch token="--fill-pink" />,
+      <ColorSwatch token="--text-inverse" />,
+    ],
+    [
+      <DocCode>navIcons</DocCode>,
+      <ColorSwatch token="--fill-pink" />,
+      <ColorSwatch token="--text-primary" />,
+    ],
+    [
+      <DocCode>menuButton</DocCode>,
+      <ColorSwatch token="--fill-pink" />,
+      <ColorSwatch token="--ink-soft" />,
+    ],
+    [
+      <DocCode>mobileCTA</DocCode>,
+      <ColorSwatch token="--fill-pink-light" />,
+      <ColorSwatch token="--text-primary" />,
+    ],
+  ]}
+/>
 
 ## Frames
 
-| Variant | Desktop | Mobile |
-| --- | --- | --- |
-| primary, secondary | 351×104, label 36px | 263×79, label 26px |
-| tertiary | 303×81, label 34px | 198×53, label 22px |
-| cleanPrimary | min 171×52, label 20px | 145×30 pill, label 14px |
-| cleanSecondary | 179×52, label 24px | 144×42, label 16px |
-| disabled | 303×81, label 30px | 198×53, label 20px |
-| navIcons | 48×48 | 60×60 |
-| menuButton | 68×68 | 68×68 |
-| mobileCTA | 226×55, label 22px | 226×55, label 22px |
+<DocTable
+  columns={['Variant', 'Desktop', 'Mobile']}
+  rows={[
+    [<DocCode>primary</DocCode>, '351×104, label 36px', '263×79, label 26px'],
+    [<DocCode>secondary</DocCode>, '351×104, label 36px', '263×79, label 26px'],
+    [<DocCode>tertiary</DocCode>, '303×81, label 34px', '198×53, label 22px'],
+    [<DocCode>cleanPrimary</DocCode>, 'min 171×52, label 20px', '145×30 pill, label 14px'],
+    [<DocCode>cleanSecondary</DocCode>, '179×52, label 24px', '144×42, label 16px'],
+    [<DocCode>disabled</DocCode>, '303×81, label 30px', '198×53, label 20px'],
+    [<DocCode>navIcons</DocCode>, '48×48', '60×60'],
+    [<DocCode>menuButton</DocCode>, '68×68', '68×68'],
+    [<DocCode>mobileCTA</DocCode>, '226×55, label 22px', '226×55, label 22px'],
+  ]}
+/>
 
-The mobile header download is `--text-primary` with `--surface-paper` type. The mobile nav icon is a 60px light square. `mobileCTA` stays the pink frame at every width.
+`mobileCTA` keeps the same frame at every width.
+
+## Mobile paints
+
+These replace the desktop paints at max-width 768px, and when `layout` is `mobile`.
+
+<DocTable
+  columns={['Variant', 'Fill', 'Label', 'Hover fill', 'Hover label']}
+  rows={[
+    [
+      <DocCode>cleanPrimary</DocCode>,
+      <ColorSwatch token="--text-primary" />,
+      <ColorSwatch token="--surface-paper" />,
+      <ColorSwatch token="--ink-raised" />,
+      <ColorSwatch token="--surface-paper" />,
+    ],
+    [
+      <DocCode>navIcons</DocCode>,
+      <ColorSwatch token="--surface-soft" />,
+      <ColorSwatch token="--ink-soft" />,
+      <ColorSwatch token="--fill-pink" />,
+      <ColorSwatch token="--ink-soft" />,
+    ],
+  ]}
+/>
 
 ## Icons
 
-| Icon | Mark |
-| --- | --- |
-| cart | GrCart, same glyph on desktop and mobile |
-| menu | Three bars |
-| close | X, shown while a menu button is active |
+<DocTable
+  columns={['Icon', 'Mark']}
+  rows={[
+    [<DocCode>cart</DocCode>, 'GrCart, same glyph on desktop and mobile'],
+    [<DocCode>menu</DocCode>, 'Three bars'],
+    [<DocCode>close</DocCode>, 'X, shown while a menu button is active'],
+  ]}
+/>
 
 ```tsx
 <ButtonComponent variant="navIcons" icon="cart" aria-label="Shop" />

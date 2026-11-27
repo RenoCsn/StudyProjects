@@ -1,0 +1,25 @@
+.token {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  border: 1px solid #bdbdbd;
+  border-radius: 2px;
+}
+
+.name {
+  display: inline;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.2;
+  color: #1c1c1c;
+}

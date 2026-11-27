@@ -1,5 +1,7 @@
 import { Controls, Description, Meta, Primary, Stories, Title } from '@storybook/addon-docs/blocks'
 
+import { ColorSwatch } from '../../../Docs/ColorSwatch'
+import { DocCode, DocTable } from '../../../Docs/DocTable'
 import * as TypographyStories from './Typography.stories'
 
 <Meta of={TypographyStories} />
@@ -11,32 +13,72 @@ import * as TypographyStories from './Typography.stories'
 
 ## Default sizes
 
-| Tag | Size |
-| --- | --- |
-| h1 | 3.5rem |
-| h2 | 2.5rem |
-| h3 | 2rem |
-| h4 | 1.5rem |
-| h5 | 1.25rem |
-| h6 | 1rem |
-| p | 1rem |
-| span | 1rem |
-
-Headings use `--heading`. Paragraph and span use `--sans`.
+<DocTable
+  columns={['Tag', 'Size', 'Font']}
+  rows={[
+    [<DocCode>h1</DocCode>, '3.5rem', <DocCode>--heading</DocCode>],
+    [<DocCode>h2</DocCode>, '2.5rem', <DocCode>--heading</DocCode>],
+    [<DocCode>h3</DocCode>, '2rem', <DocCode>--heading</DocCode>],
+    [<DocCode>h4</DocCode>, '1.5rem', <DocCode>--heading</DocCode>],
+    [<DocCode>h5</DocCode>, '1.25rem', <DocCode>--heading</DocCode>],
+    [<DocCode>h6</DocCode>, '1rem', <DocCode>--heading</DocCode>],
+    [<DocCode>p</DocCode>, '1rem', <DocCode>--sans</DocCode>],
+    [<DocCode>span</DocCode>, '1rem', <DocCode>--sans</DocCode>],
+  ]}
+/>
 
 ## Text tokens
 
-| Prop | Variable | Hex |
-| --- | --- | --- |
-| text-primary | --text-primary | #1d1d1d |
-| text-secondary | --text-secondary | #919191 |
-| text-muted | --text-muted | #e3e3e3 |
-| text-accent | --text-accent | #433A30 |
-| text-strong | --text-strong | #171717 |
-| text-inverse | --text-inverse | #eaeaea |
-| text-faint | --text-faint | #cccccc |
-| text-white | --text-white | #fff |
-| text-black | --text-black | #000 |
+<DocTable
+  columns={['Prop', 'Token', 'Hex']}
+  rows={[
+    [
+      <DocCode>text-primary</DocCode>,
+      <ColorSwatch token="--text-primary" />,
+      <DocCode>#1d1d1d</DocCode>,
+    ],
+    [
+      <DocCode>text-secondary</DocCode>,
+      <ColorSwatch token="--text-secondary" />,
+      <DocCode>#919191</DocCode>,
+    ],
+    [
+      <DocCode>text-muted</DocCode>,
+      <ColorSwatch token="--text-muted" />,
+      <DocCode>#e3e3e3</DocCode>,
+    ],
+    [
+      <DocCode>text-accent</DocCode>,
+      <ColorSwatch token="--text-accent" />,
+      <DocCode>#433A30</DocCode>,
+    ],
+    [
+      <DocCode>text-strong</DocCode>,
+      <ColorSwatch token="--text-strong" />,
+      <DocCode>#171717</DocCode>,
+    ],
+    [
+      <DocCode>text-inverse</DocCode>,
+      <ColorSwatch token="--text-inverse" />,
+      <DocCode>#eaeaea</DocCode>,
+    ],
+    [
+      <DocCode>text-faint</DocCode>,
+      <ColorSwatch token="--text-faint" />,
+      <DocCode>#cccccc</DocCode>,
+    ],
+    [
+      <DocCode>text-white</DocCode>,
+      <ColorSwatch token="--text-white" />,
+      <DocCode>#fff</DocCode>,
+    ],
+    [
+      <DocCode>text-black</DocCode>,
+      <ColorSwatch token="--text-black" />,
+      <DocCode>#000</DocCode>,
+    ],
+  ]}
+/>
 
 ```tsx
 <TypographyComponent variant="h1" size={3.5} color="text-primary">

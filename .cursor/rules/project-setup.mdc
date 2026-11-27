@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+---
+
+- Use Vite
+- Use TypeScript for all new files
+- Use css modules for all css new files
+- Prefer functional components in React
+- Use Atomic design
+- Use Storybook to create and organize the atomic design pattern
+- Use vitest for unit and component tests
+- Use playwright for visual regression test
+- Use playwright for E2E test
+- Proceed one step after another and do not rush
+- Create doc file in Storybook for each component
+- For the docs in Storybook render as tables, and every color token has a square painted with that token.
+- For Light colors keep a gray edge so the square stays visible
