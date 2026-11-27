@@ -1,0 +1,57 @@
+import { Controls, Description, Meta, Primary, Stories, Title } from '@storybook/addon-docs/blocks'
+
+import * as ButtonStories from './Button.stories'
+
+<Meta of={ButtonStories} />
+
+<Title />
+<Description />
+
+`variant` picks the frame. `href` renders an anchor. `icon` is `cart`, `menu`, or `close`. A menu button with `active` shows the close mark. `layout` forces `desktop` or `mobile`. Omit it and the frame follows the viewport, with mobile at max-width 768px. `caption` replaces the game script. An empty string hides it. Any other prop is passed to the button or the link, including `className`, `disabled`, and `onClick`.
+
+## Variants
+
+| Variant | Role | Fill | Label |
+| --- | --- | --- | --- |
+| primary | PC download | #39d5fc | #1c1c1c |
+| secondary | Other platforms | #cf89ff | #1c1c1c |
+| tertiary | More intel | #69b9fe | #433A30 |
+| cleanPrimary | Header download | #39d5fc | #1c1c1c |
+| cleanSecondary | Subscribe | #39d5fc | #2f2f2f |
+| disabled | Coming soon | #898989 | #1a1a1a |
+| navIcons | Header icon | #1d1d1d | #aaaaaa |
+| menuButton | Round menu | #f2f2f2 | #1a1a1a |
+| mobileCTA | Pink mobile download | #fb5692 | #1d1d1d |
+
+Primary hover is #cf89ff. Secondary hover is #39d5fc. Tertiary hover is #fde290. Header and subscribe hover are #6abaff and #fb5692. Icon buttons hover to #fb5692.
+
+## Frames
+
+| Variant | Desktop | Mobile |
+| --- | --- | --- |
+| primary, secondary | 351×104, label 36px | 263×79, label 26px |
+| tertiary | 303×81, label 34px | 198×53, label 22px |
+| cleanPrimary | min 171×52, label 20px | 145×30 pill, label 14px |
+| cleanSecondary | 179×52, label 24px | 144×42, label 16px |
+| disabled | 303×81, label 30px | 198×53, label 20px |
+| navIcons | 48×48 | 60×60 |
+| menuButton | 68×68 | 68×68 |
+| mobileCTA | 226×55, label 22px | 226×55, label 22px |
+
+The mobile header download is #1d1d1d with #fefefe type. The mobile nav icon is a 60px light square. `mobileCTA` stays the pink frame at every width.
+
+## Icons
+
+| Icon | Mark |
+| --- | --- |
+| cart | GrCart, same glyph on desktop and mobile |
+| menu | Three bars |
+| close | X, shown while a menu button is active |
+
+```tsx
+<ButtonComponent variant="navIcons" icon="cart" aria-label="Shop" />
+```
+
+<Primary />
+<Controls />
+<Stories />
