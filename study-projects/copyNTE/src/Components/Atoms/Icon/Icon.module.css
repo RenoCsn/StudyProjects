@@ -1,0 +1,51 @@
+.root {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  color: inherit;
+}
+
+.root[data-fill='true'] :global(path),
+.root[data-fill='true'] :global(circle),
+.root[data-fill='true'] :global(rect),
+.root[data-fill='true'] :global(ellipse),
+.root[data-fill='true'] :global(polygon),
+.root[data-fill='true'] :global(polyline) {
+  fill: var(--icon-fill);
+}
+
+.root[data-stroke='true'] :global(path),
+.root[data-stroke='true'] :global(circle),
+.root[data-stroke='true'] :global(rect),
+.root[data-stroke='true'] :global(ellipse),
+.root[data-stroke='true'] :global(polygon),
+.root[data-stroke='true'] :global(polyline) {
+  stroke: var(--icon-stroke);
+}
+
+.root[data-stroke-width='true'] :global(path),
+.root[data-stroke-width='true'] :global(circle),
+.root[data-stroke-width='true'] :global(rect),
+.root[data-stroke-width='true'] :global(ellipse),
+.root[data-stroke-width='true'] :global(polygon),
+.root[data-stroke-width='true'] :global(polyline) {
+  stroke-width: var(--icon-stroke-width);
+}
+
+.root[data-stroke-linecap='true'] :global(path),
+.root[data-stroke-linecap='true'] :global(circle),
+.root[data-stroke-linecap='true'] :global(rect),
+.root[data-stroke-linecap='true'] :global(ellipse),
+.root[data-stroke-linecap='true'] :global(polygon),
+.root[data-stroke-linecap='true'] :global(polyline) {
+  stroke-linecap: var(--icon-stroke-linecap);
+}
+
+.root[data-stroke-linejoin='true'] :global(path),
+.root[data-stroke-linejoin='true'] :global(circle),
+.root[data-stroke-linejoin='true'] :global(rect),
+.root[data-stroke-linejoin='true'] :global(ellipse),
+.root[data-stroke-linejoin='true'] :global(polygon),
+.root[data-stroke-linejoin='true'] :global(polyline) {
+  stroke-linejoin: var(--icon-stroke-linejoin);
+}

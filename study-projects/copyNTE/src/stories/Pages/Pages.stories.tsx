@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { LayerOverview } from '../../LayerOverview'
+import { LayerOverview } from '../LayerOverview'
 
 const meta = {
   title: 'Pages',
@@ -19,13 +19,13 @@ export const Overview: Story = {
   args: {
     title: 'Pages',
     summary:
-      'A page is a template filled with the homepage content. The app renders this. Markup snapshots of the full page come after it is built.',
+      'A page fills a template with the English copy and images. It is outside the atom and molecule tree. The app renders this page.',
     items: [
       {
         name: 'Home',
         detail: 'English homepage at /en/.',
       },
     ],
-    folder: 'src/Components/Pages/{Name}',
+    folder: 'src/Pages/{Name}',
   },
 }

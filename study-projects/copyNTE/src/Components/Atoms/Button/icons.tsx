@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import { GrCart } from 'react-icons/gr'
 import type { ButtonIcon } from '../../../Utils/Types/ButtonType'
+import { IconComponent } from '../Icon/index'
 
 /** Storybook's object control turns a missing child into {}. Ignore that. */
 export const buttonLabel = (children: ReactNode): ReactNode => {
@@ -18,7 +18,7 @@ export const buttonLabel = (children: ReactNode): ReactNode => {
 
 export const ButtonGlyph = ({ name }: { name: ButtonIcon }) => {
   if (name === 'cart') {
-    return <GrCart aria-hidden='true' />
+    return <IconComponent name='cart' width='100%' height='100%' />
   }
 
   if (name === 'menu') {

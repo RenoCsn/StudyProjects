@@ -33,6 +33,7 @@ export default defineConfig({
       include: [
         'src/Components/Atoms/Button/index.tsx',
         'src/Components/Atoms/Typography/index.tsx',
+        'src/Components/Atoms/Icon/index.tsx',
       ],
       thresholds: {
         lines: 100,

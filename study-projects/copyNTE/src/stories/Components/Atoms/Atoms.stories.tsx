@@ -19,7 +19,7 @@ export const Overview: Story = {
   args: {
     title: 'Atoms',
     summary:
-      'Smallest pieces on the homepage. Button and Typography are in place. Button text is set with Typography.',
+      'Smallest pieces on the homepage. Button, Typography, and Icon are in place. Button text is set with Typography.',
     items: [
       {
         name: 'Button',
@@ -31,7 +31,8 @@ export const Overview: Story = {
       },
       {
         name: 'Icon',
-        detail: 'Header and footer marks.',
+        detail:
+          'Marks from the icons folder. name is the svg file. Size, color, and the other svg attributes are props.',
       },
       {
         name: 'Logo',

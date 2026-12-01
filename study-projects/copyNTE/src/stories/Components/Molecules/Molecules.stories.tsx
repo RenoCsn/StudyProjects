@@ -19,7 +19,7 @@ export const Overview: Story = {
   args: {
     title: 'Molecules',
     summary:
-      'A molecule is a few atoms with one job. It does not own a whole page section.',
+      'A molecule is a few atoms with one job. It imports atoms only. It does not own a homepage block, and it does not import an organism, a template, or a page.',
     items: [
       {
         name: 'DownloadActions',

@@ -19,44 +19,49 @@ export const Overview: Story = {
   args: {
     title: 'Project',
     summary:
-      'Copy of the NTE homepage. Each piece is a CSS module, a type file, and a story. Stories are grouped by atomic design. Tests are added with the piece they cover. Page snapshots wait until the page is built.',
+      'Copy of the NTE homepage. Atoms and molecules are the design system. Organisms, templates, and the page sit outside that tree. Each piece is a CSS module, a type file, a story, and an MDX doc. Tests are added with the piece they cover.',
     items: [
       {
-        name: 'Component files',
+        name: 'Design system',
         detail:
-          'src/Components/{Layer}/{Name}/index.tsx and {Name}.module.css',
+          'src/Components/Atoms/{Name} and src/Components/Molecules/{Name}. Atoms import nothing above them. Molecules import atoms only.',
+      },
+      {
+        name: 'Product',
+        detail:
+          'src/Organisms/{Name} is one homepage block. src/Templates/{Name} places the organisms. src/Pages/{Name} fills a template with copy and images. App renders the page.',
+      },
+      {
+        name: 'Component files',
+        detail: '{Name}/index.tsx exports {Name}Component, plus {Name}.module.css',
       },
       {
         name: 'Types',
-        detail: 'src/Utils/Type/{Name}Type.ts',
+        detail: 'src/Utils/Types/{Name}Type.ts',
       },
       {
         name: 'Story',
         detail:
-          'src/stories/Components/{Layer}/{Name}/{Name}.stories.tsx — title {Layer}/{Name}',
+          'src/stories/{same folders}/{Name}/{Name}.stories.tsx and {Name}.mdx. Register the MDX in .storybook/main.ts.',
       },
       {
         name: 'Unit',
-        detail: 'Vitest. Colocated *.unit.test.ts for logic with no DOM.',
+        detail: 'Vitest. {Name}.unit.test.ts next to the component, for logic with no DOM.',
       },
       {
         name: 'Component tests',
         detail:
-          'Vitest. Colocated *.component.test.tsx, plus the Storybook play function.',
+          'Vitest. {Name}.component.test.tsx next to the component, plus the Storybook play function.',
       },
       {
         name: 'Visual',
-        detail: 'Playwright screenshots of each story.',
+        detail: 'Playwright screenshots of each story, in e2e/visual/.',
       },
       {
         name: 'End to end',
-        detail: 'Playwright specs in e2e/.',
-      },
-      {
-        name: 'Snapshot',
-        detail: 'Markup snapshots after the homepage is assembled.',
+        detail: 'Playwright flows in e2e/. Config is playwright.config.ts at the app root.',
       },
     ],
-    folder: 'src/Components/{Atoms,Molecules,Organisms,Templates,Pages}',
+    folder: 'src/Components/{Atoms,Molecules}, src/Organisms, src/Templates, src/Pages',
   },
 }

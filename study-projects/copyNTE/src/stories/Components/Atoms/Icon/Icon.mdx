@@ -1,0 +1,105 @@
+import { Controls, Description, Meta, Primary, Stories, Title } from '@storybook/addon-docs/blocks'
+
+import { iconNames, iconSources } from '../../../../Components/Atoms/Icon/icons'
+import { ColorSwatch } from '../../../Docs/ColorSwatch'
+import { DocCode, DocTable } from '../../../Docs/DocTable'
+import * as IconStories from './Icon.stories'
+
+<Meta of={IconStories} />
+
+<Title />
+<Description />
+
+`name` is the file name in `src/Components/Atoms/Icon/icons`. `size` sets the width and height in pixels. `color` selects a global text token, and the mark paints with `currentColor`. `title` names the icon for assistive tech. Any other prop is an svg attribute, including `fill`, `stroke`, `strokeWidth`, `width`, `height`, `viewBox`, `className`, and `onClick`. Add a file to that folder and add its name to `iconNames`. The module checks the folder against that list. Every story shows the same wrapping list of every icon.
+
+## Props
+
+<DocTable
+  columns={['Prop', 'Controls', 'Default']}
+  rows={[
+    [<DocCode>name</DocCode>, 'Which svg file to draw', 'Required'],
+    [<DocCode>size</DocCode>, 'Width and height in pixels', '24'],
+    [<DocCode>color</DocCode>, 'Text token. The mark uses currentColor', 'Inherit'],
+    [<DocCode>title</DocCode>, 'Accessible name, drawn as an svg title', 'Hidden from assistive tech'],
+    [<DocCode>width</DocCode>, 'SVG width. Overrides size', 'size'],
+    [<DocCode>height</DocCode>, 'SVG height. Overrides size', 'size'],
+    [<DocCode>fill</DocCode>, 'Shape fill', 'currentColor on filled marks'],
+    [<DocCode>stroke</DocCode>, 'Shape stroke', 'currentColor on stroked marks'],
+    [<DocCode>strokeWidth</DocCode>, 'Stroke width', 'From the file'],
+    [<DocCode>strokeLinecap</DocCode>, 'Stroke line cap', 'From the file'],
+    [<DocCode>strokeLinejoin</DocCode>, 'Stroke line join', 'From the file'],
+    [<DocCode>viewBox</DocCode>, 'SVG view box', 'From the file'],
+  ]}
+/>
+
+## Icons
+
+<DocTable
+  columns={['Name', 'View box', 'Paint']}
+  rows={iconNames.map((name) => [
+    <DocCode>{name}</DocCode>,
+    <DocCode>{iconSources[name].viewBox}</DocCode>,
+    iconSources[name].paint,
+  ])}
+/>
+
+## Text tokens
+
+<DocTable
+  columns={['Prop', 'Token', 'Hex']}
+  rows={[
+    [
+      <DocCode>text-primary</DocCode>,
+      <ColorSwatch token="--text-primary" />,
+      <DocCode>#1d1d1d</DocCode>,
+    ],
+    [
+      <DocCode>text-secondary</DocCode>,
+      <ColorSwatch token="--text-secondary" />,
+      <DocCode>#919191</DocCode>,
+    ],
+    [
+      <DocCode>text-muted</DocCode>,
+      <ColorSwatch token="--text-muted" />,
+      <DocCode>#e3e3e3</DocCode>,
+    ],
+    [
+      <DocCode>text-accent</DocCode>,
+      <ColorSwatch token="--text-accent" />,
+      <DocCode>#433A30</DocCode>,
+    ],
+    [
+      <DocCode>text-strong</DocCode>,
+      <ColorSwatch token="--text-strong" />,
+      <DocCode>#171717</DocCode>,
+    ],
+    [
+      <DocCode>text-inverse</DocCode>,
+      <ColorSwatch token="--text-inverse" />,
+      <DocCode>#eaeaea</DocCode>,
+    ],
+    [
+      <DocCode>text-faint</DocCode>,
+      <ColorSwatch token="--text-faint" />,
+      <DocCode>#cccccc</DocCode>,
+    ],
+    [
+      <DocCode>text-white</DocCode>,
+      <ColorSwatch token="--text-white" />,
+      <DocCode>#fff</DocCode>,
+    ],
+    [
+      <DocCode>text-black</DocCode>,
+      <ColorSwatch token="--text-black" />,
+      <DocCode>#000</DocCode>,
+    ],
+  ]}
+/>
+
+```tsx
+<IconComponent name="discord" size={32} color="text-primary" />
+```
+
+<Primary />
+<Controls />
+<Stories />

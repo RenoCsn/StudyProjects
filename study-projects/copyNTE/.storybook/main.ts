@@ -4,7 +4,8 @@ const config: StorybookConfig = {
   "stories": [
     "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)",
     "../src/stories/Components/Atoms/Typography/Typography.mdx",
-    "../src/stories/Components/Atoms/Button/Button.mdx"
+    "../src/stories/Components/Atoms/Button/Button.mdx",
+    "../src/stories/Components/Atoms/Icon/Icon.mdx"
   ],
   "addons": [
     "@chromatic-com/storybook",

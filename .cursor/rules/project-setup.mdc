@@ -1,17 +1,65 @@
 ---
-alwaysApply: true
+description: Front-end pattern for copyNTE. Add each new React app to globs. Does not apply to pulseLP.
+globs: study-projects/copyNTE/**/*
+alwaysApply: false
 ---
 
-- Use Vite
-- Use TypeScript for all new files
-- Use css modules for all css new files
-- Prefer functional components in React
-- Use Atomic design
-- Use Storybook to create and organize the atomic design pattern
-- Use vitest for unit and component tests
-- Use playwright for visual regression test
-- Use playwright for E2E test
-- Proceed one step after another and do not rush
-- Create doc file in Storybook for each component
-- For the docs in Storybook render as tables, and every color token has a square painted with that token.
-- For Light colors keep a gray edge so the square stays visible
+# Front-end pattern
+
+Use this for copyNTE and for React apps listed in `globs`. Do not use it in `study-projects/pulseLP`. When a new React app is added under `study-projects/`, add its path to `globs` before creating components.
+
+## Stack
+
+- Vite, React, and TypeScript for every new file.
+- Function components only. Export `{Name}Component` from `index.tsx`. The props argument is typed `{Name}Type`.
+- Component CSS is a CSS module named `{Name}.module.css`, next to that `index.tsx`.
+- `src/index.css` stays global: reset, fonts, and color tokens on `:root`. Do not convert it to a CSS module, and do not add component rules there. Paint color with `var(--token)`.
+
+## Where files go
+
+Design system, two layers:
+
+- Atom: `src/Components/Atoms/{Name}/`. One control. No page copy, no fetch. Import nothing from Molecules, Organisms, Templates, or Pages.
+- Molecule: `src/Components/Molecules/{Name}/`. A few atoms with one job. Import atoms only. A molecule is not an organism.
+
+Product, outside that tree:
+
+- Organism: `src/Organisms/{Name}/`. One homepage block. Compose atoms and molecules. Do not import another organism, a template, or a page. Copy and images arrive as props.
+- Template: `src/Templates/{Name}/`. Place the organisms. Do not own the English copy or the final images, and do not import a page.
+- Page: `src/Pages/{Name}/`. Fill a template with the copy and images. `App.tsx` renders the page.
+
+Do not add a `Sections` folder.
+
+Keep the files split:
+
+- Component: `src/.../{Name}/index.tsx` and `{Name}.module.css`
+- Props: `src/Utils/Types/{Name}Type.ts`, exported as `{Name}Type`
+- Story: `src/stories/.../{Name}/{Name}.stories.tsx`, title mirroring those folders
+- Docs: `{Name}.mdx` beside the story, and register that file in `.storybook/main.ts`
+
+```tsx
+import type { ButtonType } from '../../../Utils/Types/ButtonType'
+import styles from './Button.module.css'
+
+export const ButtonComponent = ({ variant, children, ...props }: ButtonType) => {
+  return (
+    <button className={styles.button} {...props}>
+      {children}
+    </button>
+  )
+}
+```
+
+## Docs
+
+Each component gets an MDX page built with `DocTable` and `DocCode` from `src/stories/Docs/DocTable.tsx`. Paint every color token with `ColorSwatch` from `src/stories/Docs/ColorSwatch.tsx`. That swatch has a gray border, so a light token stays visible. Tokens come from `src/index.css`. Do not document a hex that has no custom property.
+
+## Tests
+
+Finish one piece in this order, then start the next: type, component and CSS module, story, MDX, tests.
+
+- Unit: Vitest, `{Name}.unit.test.ts` next to the component, for logic with no DOM.
+- Component: Vitest, `{Name}.component.test.tsx` next to the component. Interaction that belongs in Storybook goes in the story `play` function.
+- Visual: Playwright screenshots of each story, in `e2e/visual/`.
+- End to end: Playwright flows in `e2e/`.
+- Config: `playwright.config.ts` at the app root. Do not add a Vitest browser screenshot project.

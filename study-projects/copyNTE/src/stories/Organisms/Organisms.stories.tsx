@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { LayerOverview } from '../../LayerOverview'
+import { LayerOverview } from '../LayerOverview'
 
 const meta = {
   title: 'Organisms',
@@ -19,7 +19,7 @@ export const Overview: Story = {
   args: {
     title: 'Organisms',
     summary:
-      'A section of the homepage. Organisms compose molecules and atoms, and match the blocks on nte.perfectworld.com.',
+      'One block of the homepage. An organism composes molecules and atoms. It sits outside the design system, and copy and images arrive as props.',
     items: [
       {
         name: 'Header',
@@ -67,6 +67,6 @@ export const Overview: Story = {
         detail: 'Shared popup for download, login, register, and age gates.',
       },
     ],
-    folder: 'src/Components/Organisms/{Name}',
+    folder: 'src/Organisms/{Name}',
   },
 }

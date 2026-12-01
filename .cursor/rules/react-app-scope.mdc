@@ -1,0 +1,10 @@
+---
+description: Which projects use the React front-end pattern
+alwaysApply: true
+---
+
+# React app scope
+
+`project-setup.mdc` is the front-end pattern for `study-projects/copyNTE` and for later React apps. It does not apply to `study-projects/pulseLP`. Leave pulseLP on its current structure.
+
+When creating a React app under `study-projects/`, add that app's path to the `globs` of `project-setup.mdc` before building components.

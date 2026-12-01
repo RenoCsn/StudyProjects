@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { LayerOverview } from '../../LayerOverview'
+import { LayerOverview } from '../LayerOverview'
 
 const meta = {
   title: 'Templates',
@@ -19,7 +19,7 @@ export const Overview: Story = {
   args: {
     title: 'Templates',
     summary:
-      'A template places the organisms on the page. It does not own the English copy or the final images.',
+      'A template places the organisms on the page. It does not own the English copy or the final images, and it does not import a page.',
     items: [
       {
         name: 'Home',
@@ -27,6 +27,6 @@ export const Overview: Story = {
           'Header, hero, role showcase, feature carousel, city showcase, email subscribe, fixed bar, footer, and dialogs.',
       },
     ],
-    folder: 'src/Components/Templates/{Name}',
+    folder: 'src/Templates/{Name}',
   },
 }
